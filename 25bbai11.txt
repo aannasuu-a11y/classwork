@@ -1,0 +1,36 @@
+ create database anna;
+ use anna;
+ 
+create table empp(emp_id varchar(50),
+ emp_name varchar(20),
+ emp_designation varchar(40),
+ emp_age int);
+ select * from emp;
+ 
+ insert into empp values(1,'a','hr',26);
+ insert into empp values(2,'b','ds',34);
+ insert into empp values(3,'c','da',34);
+ insert into empp values(4,'d','se',35);
+ insert into empp values(5,'t','de',35);
+ insert into empp values(6,'k','fe',18);
+ insert into empp values(7,'j','au',16);
+insert into empp values(8,'o','lu',74);
+insert into empp values(9,'n','gp',21);
+insert into empp values(10,'g','su',33);
+ select * from empp;
+ 
+ update empp set emp_name ='anna',emp_age=24
+ where emp_id=1;
+ select * from empp;
+  update empp set emp_designation='hr'
+where emp_id=2;
+ select * from empp;
+ 
+   delete from empp where emp_id='e5';
+   select * from empp;
+   delete from empp where emp_age='34';
+      select * from empp;
+      
+alter table empp add emp_dept varchar(30), 
+add emp_location varchar(25);
+select * from empp;
