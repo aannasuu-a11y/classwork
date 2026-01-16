@@ -1,0 +1,9 @@
+create database nandana;
+use nandana;
+select*from phones;
+select distinct(processor_brand) from phones;
+select count(distinct(model)) from phones;
+select count(distinct(processor_brand)) from phones;
+update phones set processor_brand ='mediatek'where processor_brand='dimensity';
+select * from phones where price>200000;
+select max(price) from phones;
